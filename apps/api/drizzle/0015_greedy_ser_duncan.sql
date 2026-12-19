@@ -1,0 +1,2 @@
+ALTER TABLE "staff_actions" DROP CONSTRAINT "staff_actions_action_valid";--> statement-breakpoint
+ALTER TABLE "staff_actions" ADD CONSTRAINT "staff_actions_action_valid" CHECK ("staff_actions"."action" in ('pack.import', 'pack.rights', 'question.edit', 'question.approve', 'question.reject', 'note.approve', 'note.reject', 'note.ai_requeue'));

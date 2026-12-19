@@ -1,0 +1,5 @@
+# Raw source files and extraction output stay local (often copyrighted, and the repo is public)
+source/*
+staging/*
+!source/.gitkeep
+!staging/.gitkeep

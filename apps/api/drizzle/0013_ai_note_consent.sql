@@ -1,0 +1,1 @@
+ALTER TABLE "class_notes" ADD COLUMN "ai_consent_at" timestamp with time zone;
